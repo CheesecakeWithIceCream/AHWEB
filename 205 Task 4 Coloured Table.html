@@ -1,49 +1,53 @@
-<style>
-    .red {
-        background-color: red }
-    .green {
-        background-color: green    }
-    .purple {
-        background-color: purple   }
-    .blue {
-        background-color: blue   }
-    .white {
-        background-color:white
-    }
-</style>
-
-<table width = "900" height = "600">
-    <tr>
-        <td rowspan = "9" colspan = "2" width = "18%" class="red"></td>
-        <td rowspan = "2" colspan = "2" height = "133" class="white"></td>
-        <td rowspan = "2" colspan = "3" height = "133" class="green"></td>
-        <td rowspan = "2" colspan = "2" height = "133" class="white"></td>
-        <td rowspan = "9" colspan = "2" width = "18%" class="red"></td>
-    </tr>
-    <tr>
-    </tr>
-    <tr>
-        <td rowspan = "2" colspan = "7" height = "133" class="blue"></td>
-    </tr>
-    <tr>
-    </tr>
-    <tr>
-        <td height = "67" class="white"></td>
-        <td class="purple"></td>
-        <td class="white"></td>
-        <td class="purple"></td>
-        <td class="white"></td>
-        <td class="purple"></td>
-        <td class="white"></td>
-    </tr>
-    <tr>
-        <td rowspan = "2" colspan = "7" height = "133" class="green"></td>
-    </tr>
-    <tr>
-    </tr>
-    <tr>
-        <td rowspan = "2" colspan = "7" height = "133" class="purple"></td>
-    </tr>
-    <tr>
-    </tr>
-</table>
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="index.css" />
+    </head>
+    <body>
+        <h1>AH Coloured Table - Answer</h1>
+        <table border=1>
+            <tr>
+                <th>1</th>
+                <th>2</th>
+                <th>3</th>
+                <th>4</th>
+                <th>5</th>
+                <th>6</th>
+                <th>7</th>
+                <th>8</th>
+                <th>9</th>
+                <th>10</th>
+                <th>11</th>
+            </tr>
+            <tr>
+                <td class="r" rowspan="9" colspan="2">r</td>
+                <td class="w" rowspan="2" colspan="2">w</td>
+                <td class="g" rowspan="2" colspan="3">g</td>
+                <td class="w" rowspan="2" colspan="2">w</td>
+                <td class="r" rowspan="9" colspan="2">r</td>
+            </tr>
+            <tr></tr> <!-- you need this because rowspan = 2 -->
+            <tr>
+                <td class="b" rowspan="2" colspan="7">b</td>
+            </tr>
+            <tr></tr>  <!-- you need this because rowspan = 2 -->
+            <tr>
+                <td rowspan="1" class="w">w</td>
+                <td class="p">p</td>
+                <td class="w">w</td>
+                <td class="p">p</td>
+                <td class="w">w</td>
+                <td class="p">p</td>
+                <td class="w">w</td>
+            </tr>
+            <tr>
+                <td class="g" rowspan="2" colspan="7">g</td>
+            </tr>
+            <tr></tr> <!-- you need this because rowspan = 2 -->
+            <tr>
+                <td class="p" rowspan="2" colspan="7">p</td>
+            </tr>
+            <tr></tr> <!-- you need this because rowspan = 2 -->
+            
+        </table>
+    </body>
+</html>
